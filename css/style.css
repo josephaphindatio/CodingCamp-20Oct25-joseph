@@ -1,0 +1,305 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+    display: flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:6px 20px;
+    border-bottom:2px solid #ffffff;
+    background-color: #ffffff; 
+    position: sticky; 
+    top: 0; 
+    z-index: 1000;
+}
+
+.nav{
+   border: 0px solid #ffffff;
+   border-radius: 10px;
+   padding: 6px 12px;
+   font-family: "Vidaloka", serif;
+   color: #000000;
+   user-select: none;
+   pointer-events: none;
+   
+}
+.nav a{
+  color: #000000;
+  font-family: "Vidaloka", serif;
+  text-decoration: none;
+  margin: 0px 20px;
+  user-select: auto;
+  pointer-events: all;
+}
+.nav a:hover{
+  color: #db3349;
+  transition: 0.3s;
+}
+
+.hero{
+    padding:32px 75px; 
+    height: 100vh;
+    background-image: url(../images/banner2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    display: flex-start;
+}
+
+.hero-body{
+  color: #ffffff;
+  padding-top: 150px;
+}
+.hero-body h1{
+  font-family: "Vidaloka", serif;
+  font-size: 48px;
+  letter-spacing: 2px;
+}
+.hero-body p{
+  font-family: 'Glacial Indifference', sans-serif;
+  font-size: 18px;
+}
+
+.aboutme{
+  padding: 60px 75px;
+  background-color: #ffffff;
+  font-family: 'Glacial Indifference', sans-serif;
+}
+.aboutme h1{
+  font-family: 'Vidaloka', serif;
+  text-align: center;
+  margin-bottom: 40px;
+  color: #db3349;
+  font-size: 32px;
+}
+
+.about-card{
+  display: flex;
+  align-items: center;
+  border: 1px solid #000000;
+  margin-bottom: 30px;
+  background-color: #F9F9F9;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.about-card.r {
+  flex-direction: row-reverse;
+}
+
+.about-card img{
+  width: 20%;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+.about-text{
+  padding: 40px 60px;
+}
+.about-text h2{
+  font-family: 'Vidaloka', serif;
+  color: #db3349;
+  margin-bottom: 10px;
+}
+.about-text p{
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.myskill{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 60px 0px;
+  background-color: #ffffff;
+}
+
+.myskill-content{
+  display: flex;
+  flex-direction: column;
+  padding: 60px 80px;
+  gap: 20px;
+}
+
+.myskill-title{
+  background-color: #db3349;
+  color: #ffffff;
+  padding: 30px;
+  font-family: 'Vidaloka', serif;
+}
+.myskill-title h1{
+  font-size: 36px;
+  letter-spacing: 2px;
+}
+.myskill-title p{
+  font-family: 'Glacial Indifference', sans-serif;
+  font-size: 16px;
+  margin-top: 5px;
+}
+
+.skill-card{
+  background-color: #f9f9f9;
+  padding: 20px 25px;
+  font-family: 'Glacial Indifference', sans-serif;
+  border-left: 1px solid #000000;
+  border-radius: 4px;
+  
+}
+.skill-card h2{
+  font-family: 'Vidaloka', serif;
+  color: #db3349;
+  margin-bottom: 5px;
+}
+.skill-card p{
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.myskill-photo{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow: hidden;
+  max-height: 800px;
+}
+.myskill-photo img{
+  width: 80%;
+  height: 33%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.msg {
+    background-color: #db3349;
+    color: #ffffff;
+    padding: 60px 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.msg h1 {
+    font-size: 32px;
+    font-family: 'Vidaloka', serif;
+    margin-bottom: 40px;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.msg-content {
+    display: flex;
+    gap: 40px;
+    width: 100%;
+    max-width: 1000px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 40px;
+    color: #000000;
+}
+
+.msg-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-family: 'Glacial Indifference', sans-serif;
+}
+.msg-form label {
+    font-weight: 600;
+    color: #db3349;
+}
+.msg-form span {
+    margin: 0 6px;
+    font-weight: bold;
+}
+
+.msg-form input[type="text"]{
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1.5px solid #db3349;
+    outline: none;
+    font-size: 1rem;
+}
+.msg-form input[type="date"]{
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1.5px solid #db3349;
+    outline: none;
+    font-size: 1rem;
+}
+.msg-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1.5px solid #db3349;
+    outline: none;
+    font-size: 1rem;
+}
+
+.msg-form input[type="text"]:focus{
+    border-color: #000000;
+}
+.msg-form input[type="date"]:focus{
+    border-color: #000000;
+}
+.msg-form textarea:focus {
+    border-color: #000000;
+}
+
+.kelamin {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.pesan textarea{
+  resize: none;
+}
+
+.msg-form button {
+    background-color: #db3349;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+.msg-form button:hover {
+    background-color: #b42a3c;
+    transform: scale(1.05);
+}
+
+.result {
+    flex: 1;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    padding: 20px;
+    border: 2px solid #db3349;
+    overflow-y: auto;
+    max-height: 400px;
+}
+.result h2 {
+    color: #db3349;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.result p {
+    margin: 6px 0;
+    font-size: 16px;
+}
+
+.footer{
+  background-color: #db3349;
+  color: #ffffff;
+  font-family: 'Glacial Indifference', sans-serif;
+}
